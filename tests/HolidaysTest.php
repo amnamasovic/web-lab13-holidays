@@ -10,7 +10,7 @@ class HolidaysTest extends TestCase
     {
         $raw = [['date' => '2027-01-01', 'name' => "New Year's Day", 'countryCode' => 'BA', 'global' => true]];
 
-        $this->assertSame([['date' => '2027-01-02', 'name' => "New Year's Day"]], Holidays::summarize($raw));
+        $this->assertSame([['date' => '2027-01-01', 'name' => "New Year's Day"]], Holidays::summarize($raw));
     }
 
     public function test_summarize_rejects_an_empty_answer(): void
